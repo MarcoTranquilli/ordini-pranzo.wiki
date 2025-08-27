@@ -1,9 +1,9 @@
-# Benvenuti nella Wiki di ordini-pranzo!
+# Benvenuti nella Wiki di dosemagna!
 
-## Questa Wiki è lo spazio collaborativo per documentare e pianificare lo sviluppo dell'applicazione Ordini Pranzo di Gruppo. Qui troverete la roadmap del progetto, le descrizioni delle funzionalità e tutte le informazioni necessarie per utilizzare al meglio l'app o contribuire al suo miglioramento.
+## Questa Wiki è lo spazio collaborativo per documentare e pianificare lo sviluppo dell'applicazione dosemagna. Qui troverete la roadmap del progetto, le descrizioni delle funzionalità e tutte le informazioni necessarie per utilizzare al meglio l'app o contribuire al suo miglioramento.
 
 ### 🎯 Scopo del Progetto
-L'applicazione ordini-pranzo nasce per risolvere un problema comune in molti uffici: la gestione caotica degli ordini di pranzo collettivi. L'obiettivo è sostituire liste su fogli di carta, messaggi sparsi su chat e confusione sui pagamenti con una piattaforma web centralizzata, semplice e in tempo reale.
+L'applicazione dosemagna nasce per risolvere un problema comune in molti uffici: la gestione caotica degli ordini di pranzo collettivi. L'obiettivo è sostituire liste su fogli di carta, messaggi sparsi su chat e confusione sui pagamenti con una piattaforma web centralizzata, semplice e in tempo reale.
 
 Link all'applicazione live: https://marcotranquilli.github.io/ordini-pranzo/
 
